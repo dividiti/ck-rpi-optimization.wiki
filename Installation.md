@@ -2,6 +2,21 @@
 
 # Installing CK
 
+The minimal installation requires:
+
+* Python 2.7 or 3.3+ (limitation is mainly due to unitests)
+* Git command line client.
+
+You can install CK in your local user space simply as following:
+
+```
+$ git clone http://github.com/ctuning/ck
+$ export PATH=$PWD/ck/bin:$PATH
+
+```
+
+or via pip with sudo
+
 ```
 $ sudo pip install ck
 ```
