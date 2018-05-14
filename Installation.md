@@ -10,12 +10,13 @@ The minimal installation requires:
 You can install CK in your local user space simply as following:
 
 ```
-$ git clone http://github.com/ctuning/ck
-$ export PATH=$PWD/ck/bin:$PATH
+$ git clone https://github.com/ctuning/ck ck-master
+$ export PATH=$PWD/ck-master/bin:$PATH
+$ export PYTHONPATH=$PWD/ck-master:$PYTHONPATH
 
 ```
 
-or via pip with sudo
+or via pip with sudo (in such case you don't need to set up environment variable yourself):
 
 ```
 $ sudo pip install ck
