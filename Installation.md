@@ -7,7 +7,7 @@ The minimal installation requires:
 * Python 2.7 or 3.3+ (limitation is mainly due to unitests)
 * Git command line client.
 
-You can install CK in your local user space simply as following:
+You can install CK in your local user space simply as follows:
 
 ```
 $ git clone https://github.com/ctuning/ck ck-master
