@@ -14,7 +14,7 @@ across diverse hardware, continuously share best found solutions in the public r
 and even use machine learning to extrapolate this information and predict better optimizations
 or hardware designs ([see our vision paper 2](http://arxiv.org/abs/1506.06256)).
 
-It is even possible to use [Android app](https://play.google.com/store/apps/details?id=openscience.crowdsource.experiments) to participate
+It is even possible to use [Android app](http://cKnowledge.org/android-apps.html) to participate
 in such crowd-tuning of shared applications and kernels 
 across numerous and diverse mobile devices.
 
